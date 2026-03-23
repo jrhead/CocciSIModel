@@ -47,15 +47,12 @@ SIR_weibull = function(t, # t is age
 logPrior = function(par){ # input: parameter values
   
   # Prior on r - rate of waning
-  #logPriorR <- dbeta(par[1]/100, shape1 = 3, shape2 = 50, log = TRUE)
   logPriorR <- dbeta(par[1]/100, shape1 = 1.1, shape2 = 16.67, log = TRUE)
   
   # Prior on Se0 (Sensitivity at age 0)
-  #logPriorSe0 <- dbeta(par[2]/100, shape1 = 60, shape2 = 20, log = TRUE)
   logPriorSe0 <- dbeta(par[2]/100, shape1 = 1.7, shape2 = 0.66, log = TRUE) 
   
   # Prior on Se1 (rate of waning of sensitivity with age, in years)
-  #logPriorSe1 <- dunif(par[3], min = 0, max = 1.5, log = TRUE)
   logPriorSe1 <- dbeta(par[3]/100, shape1 = 1, shape2 = 60, log = TRUE)
   
   # Prior on Se1 (rate of waning of sensitivity with age, in years)

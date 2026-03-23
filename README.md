@@ -1,4 +1,8 @@
-# Code used in "Coccidioides skin test performance and patterns of prior immunity to coccidioidomycosis among a large population of males entering California state prisons, 2015–2024: a population-based modelling study" by Head, et al.
+# README
+
+This github repo contains the code used in "Coccidioides skin test performance and patterns of prior immunity to coccidioidomycosis among a large population of males entering California state prisons, 2015–2024: a population-based modelling study" published in *Lancet Regional Health - Americas* by Head, et al.
+
+**Important note:** The data used in this study were obtained via a data use agreement with California Correctional Health Care Services and cannot be shared. The code is shared for the sake of transparency and reproducibility, but the code cannot run as the data as not shared.
 
 The following two R scripts are included:
 
